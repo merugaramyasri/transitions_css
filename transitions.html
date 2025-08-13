@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    nav {
+        background-color: white;
+        padding: 10px;
+    }
+
+   
+    nav ul li {
+        display: inline-block;
+        position: relative;
+        margin-right: 20px;
+    }
+
+    nav ul li a {
+        color: black;
+        padding: 10px;
+        text-decoration: none;
+        font-size: 16px;
+        transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+        color: lightgreen;
+    }
+
+    /* Add ▼ symbol after menu items with dropdown */
+    nav ul li:has(ul) > a::after {
+        content: " ▼";
+        font-size: 12px;
+    }
+
+    /* Add ▶ symbol for submenus inside Placement */
+    nav ul li ul li:has(ul) > a::after {
+        content: " ▶";
+        font-size: 12px;
+    }
+
+    /* First level dropdown */
+    nav ul li ul {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+    
+    }
+
+    nav ul li ul li {
+        display: inline-block;
+        width: 100%;
+    }
+
+    nav ul li ul li a {
+        color: black;
+        padding: 10px;
+        display: inline-block;
+        width: 100%;
+    }
+
+    nav ul li:hover > ul {
+        display: inline-block;
+    }
+
+    /* Second-level dropdown for "Practice" */
+    nav ul li ul li ul {
+        position: absolute;
+        top: 0;
+        left: 100%;
+    }
+
+    nav ul li ul li:hover > ul {
+        display: inline-block;
+    }
+
+    nav ul li ul li ul li a {
+        color: black;
+    }
+
+    nav ul li ul li a:hover {
+        color: lightgreen;
+    }
+</style>
+</head>
+<body>
+
+<nav>
+    <ul>
+        <li>
+            <a href="#">Courses</a>
+            <ul>
+                <li><a href="#">DSA to Development</a></li>
+                <li><a href="#">For Working Professionals</a></li>
+                <li><a href="#">For Students</a></li>
+                <li><a href="#">Full Stack Development</a></li>
+                <li><a href="#">All Courses</a></li>
+            </ul>
+        </li>
+
+        <li>
+            <a href="#">Placement</a>
+            <ul>
+                <li><a href="#">Placement Prep with DSA</a></li>
+                <li><a href="#">Tech Interview 101 - For Working Professional</a></li>
+                <li><a href="#">DSA to Development</a></li>
+                <li><a href="#">DSA-Self Paced</a></li>
+                <li><a href="#">System Design</a></li>
+                <li>
+                    <a href="#">Practice</a>
+                    <ul>
+                        <li><a href="#">Problem of the Day</a></li>
+                        <li><a href="#">Practice Coding Problems</a></li>
+                        <li><a href="#">Job-A-Thon Hiring Challenge</a></li>
+                        <li><a href="#">All Contest & Events</a></li>
+                    </ul>
+                </li>
+            </ul>
+        </li>
+
+        <li>
+            <a href="#">Data Science</a>
+            <ul>
+                <li><a href="#">Data Science & Machine Learning</a></li>
+                <li><a href="#">Data Science Training Program</a></li>
+                <li><a href="#">Data Analytics-Live</a></li>
+                <li><a href="#">Data Analytics Classroom Program</a></li>
+            </ul>
+        </li>
+
+        <li>
+            <a href="#">GATE</a>
+            <ul>
+                <li><a href="#">GATE CS</a></li>
+                <li><a href="#">GATE DA</a></li>
+                <li><a href="#">GATE EC</a></li>
+                <li><a href="#">GATE ISRO</a></li>
+            </ul>
+        </li>
+    </ul>
+</nav>
+
+</body>
+</html>
